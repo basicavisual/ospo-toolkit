@@ -3,7 +3,7 @@ layout: default
 ---
 <main class="container">
   <div class="row">
-    {% assign crumbs = page.url | relative_url | remove:'/index.html' | split: '/' %}
+    {% assign crumbs = page.url | remove:'/index.html' | split: '/' %}
     <nav aria-label="breadcrumb">
       <ol class="breadcrumb">
         <li class="breadcrumb-item"><a href="{{ '/' | relative_url}}">Home</a></li>
@@ -12,7 +12,7 @@ layout: default
             <li class="breadcrumb-item active" aria-current="page">{{ crumb | replace:'-',' ' | remove:'.html' | capitalize }}</li>
           {% else %}
           
-            <li class="breadcrumb-item"><a href="{% assign crumb_limit = forloop.index | plus: 2 %}{% for crumb in crumbs limit: crumb_limit %}{{ crumb | append: '/' }}{% endfor %}">{{ crumb | replace:'-',' ' | remove:'.html' | capitalize }}</a></li>
+            <li class="breadcrumb-item">{% assign crumb_limit = forloop.index | plus: 2 %}{% capture crumb_path %}{% for crumb in crumbs limit: crumb_limit %}{{ crumb | append: '/' }}{% endfor %}{% endcapture %}<a href="{{ crumb_path | relative_url }}">{{ crumb | replace:'-',' ' | remove:'.html' | capitalize }}</a></li>
           {% endif %}
         {% endfor %}
       </ol>
