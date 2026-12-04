@@ -23,7 +23,10 @@ jobs:
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          bundler-cache: true # runs bundle install and caches gems; reads .ruby-version
+          # Newer runner images only ship the latest patch of each series, so
+          # pin the minor version instead of reading the exact one in .ruby-version.
+          ruby-version: "3.3"
+          bundler-cache: true # runs bundle install and caches gems
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
