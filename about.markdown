@@ -17,10 +17,10 @@ However, in our experience as a DPG publisher, tasked with properly mantain a DP
 We hope that by publishing and growing this resource, we help other teams such as Barcelona's back in 2017 make the decisions necessary to build software that can be re-used worldwide and has a life of its own, beyond the public administration that birthed it.
 <div class="row py-5">
 <div class="col col-lg-3">
-<a href="https://decidim.org/" target="_blank"><img src="/assets/images/decidim-logo-claim.svg" class="decidim-to-black w-100" alt="Decidim Logo"></a>
+<a href="https://decidim.org/" target="_blank"><img src="{{ '/assets/images/decidim-logo-claim.svg' | relative_url }}" class="decidim-to-black w-100" alt="Decidim Logo"></a>
 </div>
 <div class="col col-lg-3">
 
-<a href="https://www.peoplepowered.org/" target="_blank"><img src="/assets/images/peoplepowered.png" class="pp-to-black w-100" alt="People Powered Logo"></a>
+<a href="https://www.peoplepowered.org/" target="_blank"><img src="{{ '/assets/images/peoplepowered.png' | relative_url }}" class="pp-to-black w-100" alt="People Powered Logo"></a>
 </div>
 </div>

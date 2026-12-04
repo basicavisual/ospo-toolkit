@@ -23,7 +23,7 @@ layout: page
 - Communication channels
 
 ## Guide to Public Workers
-- [Why DPGs](/why-dpgs/)
+- [Why DPGs]({{ '/why-dpgs/' | relative_url }})
 - Guide for publishers
 - Guide for adopters
 - List of DPGs
